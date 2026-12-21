@@ -75,6 +75,31 @@
       font-size: clamp(18px, 3vw, 21px);
       line-height: 1.65;
     }
+
+    section {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(32, 35, 31, 0.1);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      color: var(--accent-dark);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    section p,
+    section ul {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    section ul {
+      padding-left: 20px;
+    }
   </style>
 </head>
 <body>
@@ -84,11 +109,46 @@
     </nav>
 
     <h1>About Harini</h1>
-    <p class="intro">
-      I am a curious learner who enjoys creating, exploring new ideas,
-      and building useful things for the web. I am currently learning HTML,
-      CSS, and the fundamentals of JavaScript.
-    </p>
+    <section>
+      <h2>About Me</h2>
+      <p class="intro">
+        I am a curious learner who enjoys creating, exploring new ideas,
+        and building useful things for the web.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p>
+        I am building my foundation in web development through self-directed
+        learning and hands-on practice with HTML, CSS, and JavaScript.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML fundamentals and semantic page structure</li>
+        <li>CSS styling and responsive layout basics</li>
+        <li>JavaScript fundamentals in progress</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Hobbies</h2>
+      <p>
+        I enjoy exploring new ideas, learning creative skills, and
+        experimenting with small projects for the web.
+      </p>
+    </section>
+
+    <section>
+      <h2>Career Goals</h2>
+      <p>
+        My goal is to grow into a confident web developer, strengthen my
+        front-end skills, and create accessible, useful experiences for people.
+      </p>
+    </section>
   </main>
 </body>
 </html>

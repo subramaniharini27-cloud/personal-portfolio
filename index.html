@@ -40,6 +40,26 @@ g<!DOCTYPE html>
       box-shadow: 0 20px 60px rgba(32, 35, 31, 0.08);
     }
 
+    nav {
+      margin-bottom: 32px;
+    }
+
+    .nav-link {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      color: var(--accent-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus-visible {
+      background: var(--accent);
+      color: #fffdf8;
+    }
+
     h1 {
       margin: 0 0 16px;
       font-family: Georgia, "Times New Roman", serif;
@@ -78,6 +98,10 @@ g<!DOCTYPE html>
 </head>
 <body>
   <main>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="about.html">About Us</a>
+    </nav>
+
     <h1>Harini</h1>
     <p class="intro">
       I am a curious learner who enjoys creating, exploring new ideas,

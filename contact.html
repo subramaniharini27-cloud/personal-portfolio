@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Harini</title>
+  <style>
+    :root {
+      --background: #f4f1ea;
+      --surface: #fffdf8;
+      --text: #20231f;
+      --muted: #687068;
+      --accent: #cf6f45;
+      --accent-dark: #a84e2d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at top left, rgba(207, 111, 69, 0.12), transparent 32rem),
+        var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    main {
+      width: min(680px, 100%);
+      padding: clamp(32px, 8vw, 64px);
+      background: var(--surface);
+      border: 1px solid rgba(32, 35, 31, 0.08);
+      border-radius: 24px;
+      box-shadow: 0 20px 60px rgba(32, 35, 31, 0.08);
+    }
+
+    nav {
+      margin-bottom: 32px;
+    }
+
+    .nav-link {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      color: var(--accent-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus-visible {
+      background: var(--accent);
+      color: #fffdf8;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(42px, 10vw, 72px);
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+    }
+
+    .intro {
+      max-width: 520px;
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(18px, 3vw, 21px);
+      line-height: 1.65;
+    }
+
+    section {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(32, 35, 31, 0.1);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      color: var(--accent-dark);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    section p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .contact-link {
+      color: var(--accent-dark);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+    </nav>
+
+    <h1>Contact Harini</h1>
+    <p class="intro">Feel free to get in touch or connect with me online.</p>
+
+    <section>
+      <h2>Email</h2>
+      <p><a class="contact-link" href="mailto:subramaniharini27@gmail.com">subramaniharini27@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>Contact Number</h2>
+      <p><a class="contact-link" href="tel:9363200459">9363200459</a></p>
+    </section>
+
+    <section>
+      <h2>GitHub</h2>
+      <p><a class="contact-link" href="https://github.com/subramaniharini27-cloud">github.com/subramaniharini27-cloud</a></p>
+    </section>
+
+    <section>
+      <h2>LinkedIn</h2>
+      <p>Add your LinkedIn profile URL here.</p>
+    </section>
+  </main>
+</body>
+</html>

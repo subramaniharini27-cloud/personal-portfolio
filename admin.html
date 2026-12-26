@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Message Admin | Harini</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <main class="admin-page">
+    <nav class="site-nav" aria-label="Main navigation">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <div class="nav-links" id="primary-navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <h1>Message Admin</h1>
+    <p class="intro">Sign in to review and manage contact messages.</p>
+
+    <section id="login-section">
+      <h2>Admin sign in</h2>
+      <form class="contact-form" id="login-form">
+        <label for="admin-username">Username</label>
+        <input id="admin-username" name="username" type="text" maxlength="80" autocomplete="username" required>
+
+        <label for="admin-password">Password</label>
+        <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+
+        <button type="submit">Sign in</button>
+      </form>
+      <p class="admin-status" id="login-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="admin-toolbar">
+        <h2>Contact messages</h2>
+        <button class="admin-button admin-button-secondary" id="logout-button" type="button">Sign out</button>
+      </div>
+      <p class="admin-status" id="admin-status" role="status" aria-live="polite"></p>
+      <ul class="message-list" id="message-list" aria-label="Contact messages"></ul>
+
+      <section class="message-detail" id="message-detail" aria-labelledby="detail-heading" hidden>
+        <h2 id="detail-heading">Message details</h2>
+        <dl>
+          <dt>From</dt>
+          <dd id="detail-name"></dd>
+          <dt>Email</dt>
+          <dd id="detail-email"></dd>
+          <dt>Received</dt>
+          <dd id="detail-date"></dd>
+          <dt>Message</dt>
+          <dd class="detail-message" id="detail-message"></dd>
+        </dl>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

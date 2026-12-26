@@ -1,0 +1,5 @@
+
+backend/contact_messages.db
+backend/contact_messages.db-journal
+backend/__pycache__/
+AWS/*.pem

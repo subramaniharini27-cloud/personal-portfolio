@@ -23,6 +23,23 @@
     <p class="intro">Feel free to get in touch or connect with me online.</p>
 
     <section>
+      <h2>Send a message</h2>
+      <form class="contact-form" id="contact-form">
+        <label for="contact-name">Name</label>
+        <input id="contact-name" name="name" type="text" maxlength="100" autocomplete="name" required>
+
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" maxlength="254" autocomplete="email" required>
+
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" maxlength="5000" required></textarea>
+
+        <button type="submit">Send message</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section>
       <h2>Email</h2>
       <p><a class="contact-link" href="mailto:subramaniharini27@gmail.com">subramaniharini27@gmail.com</a></p>
     </section>

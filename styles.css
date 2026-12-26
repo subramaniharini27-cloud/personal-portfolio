@@ -172,6 +172,50 @@ section ul {
   font-size: 1.15rem;
 }
 
+.devops-eyebrow,
+.devops-card-label {
+  color: var(--accent-strong);
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.devops-eyebrow {
+  margin: 0 0 12px;
+}
+
+.devops-card {
+  margin-top: 32px;
+  padding: clamp(24px, 5vw, 40px);
+  border: 1px solid rgba(193, 95, 60, 0.2);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 100% 0, rgba(193, 95, 60, 0.13), transparent 18rem),
+    #f9f5f2;
+}
+
+.devops-card-label {
+  margin: 0 0 12px;
+}
+
+.devops-card h2 {
+  margin-bottom: 14px;
+  color: var(--text);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.devops-card .devops-message {
+  color: var(--muted);
+  font-size: clamp(1.1rem, 3vw, 1.35rem);
+}
+
+.devops-message strong {
+  color: var(--accent-strong);
+}
+
 .contact-link {
   color: var(--accent-strong);
   font-weight: 650;

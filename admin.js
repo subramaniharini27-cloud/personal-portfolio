@@ -105,6 +105,10 @@ async function showDashboard() {
   dashboard.hidden = false;
   try {
     await loadMessages();
+    if (new URLSearchParams(window.location.search).get("next") === "/app/admin") {
+      window.location.replace("/app/admin");
+      return;
+    }
   } catch (error) {
     dashboard.hidden = true;
     loginSection.hidden = false;
@@ -127,6 +131,9 @@ loginForm.addEventListener("submit", async function (event) {
     loginForm.reset();
     loginStatus.textContent = "";
     await showDashboard();
+    if (!dashboard.hidden) {
+      setAdminStatus("Login successful. " + adminStatus.textContent);
+    }
   } catch (error) {
     loginStatus.textContent = error.message;
   } finally {

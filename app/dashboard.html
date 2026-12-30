@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Dashboard | Learnspace</title>
+  <link rel="stylesheet" href="/app/dashboard.css">
+  <script src="/app/dashboard.js" defer></script>
+</head>
+<body>
+  <p class="auth-check" id="auth-check" role="status">Checking your account…</p>
+
+  <div class="dashboard-shell" id="dashboard" hidden>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="/app/dashboard.html" aria-label="Learnspace dashboard">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 6.5 12 3l8 3.5v10L12 21l-8-4.5v-10Z" />
+            <path d="m4.5 6.8 7.5 4 7.5-4M12 11v9.5" />
+            <path d="M8.5 5 16 9" />
+          </svg>
+        </span>
+        <span>learnspace</span>
+      </a>
+
+      <p class="sidebar-label">LEARNING SPACE</p>
+      <nav class="sidebar-nav" aria-label="Dashboard navigation">
+        <a class="side-link is-active" href="#overview" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" /></svg>
+          <span>Overview</span>
+        </a>
+        <a class="side-link" href="#courses">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" /><path d="M4 6v14m4-13h8m-8 4h7" /></svg>
+          <span>My courses</span>
+          <span class="nav-count">0</span>
+        </a>
+        <a class="side-link" href="#progress">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19V9m8 10V5m8 14v-7" /><path d="M2.5 19.5h19" /></svg>
+          <span>My progress</span>
+        </a>
+        <a class="side-link" href="#activity">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2" /><path d="M7.5 3v4m9-4v4m-13 2h17M7 13h3m4 0h3m-10 4h3" /></svg>
+          <span>Activity</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip">
+          <span class="tip-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 18h6m-5 3h4m-2-19a7 7 0 0 0-4 12.75c.56.4 1 1.25 1 2.25h6c0-1 .44-1.85 1-2.25A7 7 0 0 0 12 2Z" /></svg>
+          </span>
+          <strong>Small steps count</strong>
+          <span>Make a little time for learning today.</span>
+        </div>
+        <div class="sidebar-footer">Learn at your own pace <span aria-hidden="true">·</span> v1.0</div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-context">
+          <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+          <span>Workspace</span><span class="crumb-divider">/</span><strong>Overview</strong>
+        </div>
+        <div class="account-area">
+          <span class="topbar-date" id="today-date"></span>
+          <div class="account-control">
+            <button class="account-button" id="account-button" type="button" aria-expanded="false" aria-controls="account-menu">
+              <span class="avatar" id="header-avatar" aria-hidden="true">LS</span>
+              <span class="account-button-copy"><strong id="header-name">Learner</strong><small>My account</small></span>
+              <svg class="chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 7.5 5 5 5-5" /></svg>
+            </button>
+            <section class="account-menu" id="account-menu" aria-label="Account details" hidden>
+              <div class="account-menu-heading">
+                <span class="avatar avatar-large" id="menu-avatar" aria-hidden="true">LS</span>
+                <span><strong id="account-name">Learner</strong><small id="account-email"></small></span>
+              </div>
+              <dl class="account-details">
+                <div><dt>WhatsApp</dt><dd id="account-whatsapp"></dd></div>
+                <div><dt>Registered</dt><dd id="account-registered"></dd></div>
+              </dl>
+              <button class="logout-button" id="logout-button" type="button">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 17l5-5-5-5m5 5H3m9-9h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7" /></svg>
+                <span>Sign out</span>
+              </button>
+            </section>
+          </div>
+        </div>
+      </header>
+      <p class="dashboard-status" id="dashboard-status" role="status" hidden></p>
+
+      <main class="dashboard-content" id="overview">
+        <section class="welcome-banner" aria-labelledby="welcome-title">
+          <div class="welcome-text">
+            <p class="section-eyebrow">YOUR LEARNING SPACE</p>
+            <h1 id="welcome-title">Welcome back, <span id="welcome-name">Learner</span></h1>
+            <p>Your next step starts here. Take a look at your learning space and keep moving forward.</p>
+            <a class="primary-link" href="#courses">
+              <span>View my courses</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+            </a>
+          </div>
+          <div class="welcome-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="art-book">
+              <svg viewBox="0 0 80 80" fill="none">
+                <path d="M15 22a8 8 0 0 1 8-8h39v48H23a8 8 0 0 0-8 8V22Z" />
+                <path d="M15 22v48m8-48h31m-31 12h25m-25 9h20" />
+                <path d="m47 51 7 5 13-16" />
+              </svg>
+            </div>
+            <span class="art-sparkle sparkle-one">✦</span>
+            <span class="art-sparkle sparkle-two">✧</span>
+            <span class="art-dot"></span>
+          </div>
+        </section>
+
+        <section class="section-block" id="progress" aria-labelledby="progress-title">
+          <div class="section-heading">
+            <div><p class="section-eyebrow">A FRESH START</p><h2 id="progress-title">Your learning at a glance</h2></div>
+            <span class="updated-label"><span class="updated-dot"></span> Up to date</span>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span class="stat-icon stat-purple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" /><path d="M4 6v14m4-13h8" /></svg></span>
+              <span class="stat-label">Courses in progress</span>
+              <strong class="stat-value">0</strong>
+              <span class="stat-caption">Your courses will appear here</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-icon stat-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>
+              <span class="stat-label">Learning time</span>
+              <strong class="stat-value">—</strong>
+              <span class="stat-caption">Time spent learning</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-icon stat-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="5" /><path d="m8.5 12-1 9 4.5-2.5 4.5 2.5-1-9" /></svg></span>
+              <span class="stat-label">Courses completed</span>
+              <strong class="stat-value">0</strong>
+              <span class="stat-caption">Your achievements start here</span>
+            </article>
+          </div>
+        </section>
+
+        <div class="lower-grid">
+          <section class="content-card courses-card" id="courses" aria-labelledby="courses-title">
+            <div class="card-heading">
+              <div><p class="section-eyebrow">PICK UP WHERE YOU LEFT OFF</p><h2 id="courses-title">My courses</h2></div>
+              <span class="course-total">0 courses</span>
+            </div>
+            <div class="empty-state">
+              <span class="empty-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none"><path d="M8 12a5 5 0 0 1 5-5h27v31H13a5 5 0 0 0-5 5V12Z" /><path d="M8 14v29m9-27h15m-15 7h13" /></svg>
+              </span>
+              <h3>Your learning journey starts here</h3>
+              <p>When you join a course, you’ll find lessons and progress here.</p>
+            </div>
+          </section>
+
+          <section class="content-card activity-card" id="activity" aria-labelledby="activity-title">
+            <div class="card-heading">
+              <div><p class="section-eyebrow">YOUR RECENT MILESTONES</p><h2 id="activity-title">Recent activity</h2></div>
+              <span class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h4l3-8 4 16 3-8h4" /></svg></span>
+            </div>
+            <div class="activity-empty">
+              <span class="activity-line"></span>
+              <span>No activity yet</span>
+              <small>Your learning milestones will show up here.</small>
+            </div>
+          </section>
+        </div>
+
+        <footer class="dashboard-footer">
+          <span>Learnspace</span>
+          <span>Every lesson is a step forward.</span>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

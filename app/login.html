@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Sign in | Learnspace</title>
+  <link rel="stylesheet" href="/app/auth.css">
+  <script src="/app/auth.js" defer></script>
+</head>
+<body>
+  <main class="auth-layout">
+    <aside class="welcome-panel">
+      <a class="brand" href="/app/login.html" aria-label="Learnspace home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 6.5 12 3l8 3.5v10L12 21l-8-4.5v-10Z" />
+            <path d="m4.5 6.8 7.5 4 7.5-4M12 11v9.5" />
+            <path d="M8.5 5 16 9" />
+          </svg>
+        </span>
+        <span>learnspace</span>
+      </a>
+
+      <div class="welcome-copy">
+        <p class="eyebrow">YOUR LEARNING, IN ONE PLACE</p>
+        <h1>Pick up right where you left off.</h1>
+        <p class="welcome-description">
+          Your next lesson is closer than you think. Sign in and keep building
+          the skills that move you forward.
+        </p>
+      </div>
+
+      <div class="learning-card" aria-label="Learning management system features">
+        <div class="learning-card-heading">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>Ready when you are</span>
+          <span class="card-menu" aria-hidden="true">•••</span>
+        </div>
+        <div class="feature-row">
+          <span class="feature-icon feature-icon-purple" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" />
+              <path d="M4 6v14m4-13h8m-8 4h7" />
+            </svg>
+          </span>
+          <span class="feature-copy"><strong>Your courses</strong><small>One click from your next lesson</small></span>
+          <span class="feature-check" aria-hidden="true">↗</span>
+        </div>
+        <div class="feature-row">
+          <span class="feature-icon feature-icon-yellow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M5 19V9m7 10V5m7 14v-7" />
+              <path d="M3 19.5h18" />
+            </svg>
+          </span>
+          <span class="feature-copy"><strong>Your progress</strong><small>See how far you’ve come</small></span>
+          <span class="feature-check" aria-hidden="true">↗</span>
+        </div>
+        <div class="feature-row">
+          <span class="feature-icon feature-icon-blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.36-6.36-2.12 2.12M7.76 16.24l-2.12 2.12m12.72 0-2.12-2.12M7.76 7.76 5.64 5.64" />
+              <circle cx="12" cy="12" r="4" />
+            </svg>
+          </span>
+          <span class="feature-copy"><strong>Your next idea</strong><small>Make today a learning day</small></span>
+          <span class="feature-check" aria-hidden="true">↗</span>
+        </div>
+        <div class="progress-caption"><span>Your learning journey</span><span>Ready to continue</span></div>
+        <div class="progress-track"><span class="progress-half"></span></div>
+      </div>
+      <p class="welcome-footer">A good day to learn something new.</p>
+    </aside>
+
+    <section class="form-panel" aria-labelledby="form-title">
+      <div class="form-wrap login-wrap">
+        <a class="mobile-brand brand" href="/app/login.html" aria-label="Learnspace home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 6.5 12 3l8 3.5v10L12 21l-8-4.5v-10Z" />
+              <path d="m4.5 6.8 7.5 4 7.5-4M12 11v9.5" />
+              <path d="M8.5 5 16 9" />
+            </svg>
+          </span>
+          <span>learnspace</span>
+        </a>
+        <p class="form-eyebrow">WELCOME BACK</p>
+        <h2 id="form-title">Sign in to learn</h2>
+        <p class="form-intro">Good to see you again. Let’s get back to it.</p>
+
+        <form id="login-form" data-auth-form="login" novalidate>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" maxlength="1024" required>
+
+          <button class="submit-button" type="submit">
+            <span>Sign in</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+          </button>
+          <p class="form-status" id="auth-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="switch-prompt">New to Learnspace? <a href="/app/register.html">Create an account</a></p>
+        <p class="legal-note">Your learning journey is just a sign-in away.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

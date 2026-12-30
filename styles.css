@@ -297,6 +297,18 @@ section ul {
   gap: 16px;
 }
 
+.message-admin-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.message-admin-actions a {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
 .admin-toolbar h2 {
   margin-bottom: 0;
 }

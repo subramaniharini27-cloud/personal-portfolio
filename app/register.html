@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Create your account | Learnspace</title>
+  <link rel="stylesheet" href="/app/auth.css">
+  <script src="/app/auth.js" defer></script>
+</head>
+<body>
+  <main class="auth-layout">
+    <aside class="welcome-panel">
+      <a class="brand" href="/app/register.html" aria-label="Learnspace home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 6.5 12 3l8 3.5v10L12 21l-8-4.5v-10Z" />
+            <path d="m4.5 6.8 7.5 4 7.5-4M12 11v9.5" />
+            <path d="M8.5 5 16 9" />
+          </svg>
+        </span>
+        <span>learnspace</span>
+      </a>
+
+      <div class="welcome-copy">
+        <p class="eyebrow">YOUR LEARNING, IN ONE PLACE</p>
+        <h1>Make room for what’s next.</h1>
+        <p class="welcome-description">
+          Build a learning habit that lasts. Your courses, progress, and next
+          big idea are all waiting here.
+        </p>
+      </div>
+
+      <div class="learning-card" aria-label="Learning management system features">
+        <div class="learning-card-heading">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>Everything in sync</span>
+          <span class="card-menu" aria-hidden="true">•••</span>
+        </div>
+        <div class="feature-row">
+          <span class="feature-icon feature-icon-purple" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" />
+              <path d="M4 6v14m4-13h8m-8 4h7" />
+            </svg>
+          </span>
+          <span class="feature-copy"><strong>Courses that fit you</strong><small>Learn at your own pace</small></span>
+          <span class="feature-check" aria-hidden="true">✓</span>
+        </div>
+        <div class="feature-row">
+          <span class="feature-icon feature-icon-yellow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M5 19V9m7 10V5m7 14v-7" />
+              <path d="M3 19.5h18" />
+            </svg>
+          </span>
+          <span class="feature-copy"><strong>Progress that adds up</strong><small>Celebrate every milestone</small></span>
+          <span class="feature-check" aria-hidden="true">✓</span>
+        </div>
+        <div class="feature-row">
+          <span class="feature-icon feature-icon-blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.36-6.36-2.12 2.12M7.76 16.24l-2.12 2.12m12.72 0-2.12-2.12M7.76 7.76 5.64 5.64" />
+              <circle cx="12" cy="12" r="4" />
+            </svg>
+          </span>
+          <span class="feature-copy"><strong>A little, every day</strong><small>Keep your momentum going</small></span>
+          <span class="feature-check" aria-hidden="true">✓</span>
+        </div>
+        <div class="progress-caption"><span>Your learning journey</span><span>Just getting started</span></div>
+        <div class="progress-track"><span></span></div>
+      </div>
+      <p class="welcome-footer">A good day to learn something new.</p>
+    </aside>
+
+    <section class="form-panel" aria-labelledby="form-title">
+      <div class="form-wrap">
+        <a class="mobile-brand brand" href="/app/register.html" aria-label="Learnspace home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 6.5 12 3l8 3.5v10L12 21l-8-4.5v-10Z" />
+              <path d="m4.5 6.8 7.5 4 7.5-4M12 11v9.5" />
+              <path d="M8.5 5 16 9" />
+            </svg>
+          </span>
+          <span>learnspace</span>
+        </a>
+        <p class="form-eyebrow">GET STARTED — IT’S FREE</p>
+        <h2 id="form-title">Create your account</h2>
+        <p class="form-intro">A few details and you’re on your way.</p>
+
+        <form id="register-form" data-auth-form="register" novalidate>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" maxlength="100" required>
+
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+
+          <label for="whatsapp">WhatsApp number</label>
+          <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="+1 (555) 000-0000" maxlength="30" required>
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" maxlength="1024" required>
+
+          <label for="registered-at">Registered at</label>
+          <input id="registered-at" name="registered_at" type="text" value="Set automatically when you join" readonly aria-describedby="registered-hint">
+          <small class="field-hint" id="registered-hint">Your account creation time is saved automatically.</small>
+
+          <button class="submit-button" type="submit">
+            <span>Create account</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+          </button>
+          <p class="form-status" id="auth-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="switch-prompt">Already have an account? <a href="/app/login.html">Sign in</a></p>
+        <p class="legal-note">By creating an account, you agree to learn at your own pace.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
